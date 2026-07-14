@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Powerlifting Tracker
 
 A lightweight C++ web application for powerlifters to track nutrition, log squat/bench/deadlift sessions, calculate relative strength scores, and visualize progress over time.
@@ -129,3 +130,9 @@ git push origin main
 ## Formula Notes
 
 Wilks uses the 2020 polynomial coefficients with a `600 / polynomial(bodyweight)` coefficient. DOTS uses the sex-specific fourth-order polynomial coefficient and multiplies it by the lifted total.
+=======
+# Powerlifting-Tracker
+This is a tool that logs daily nutritional macros, calculates strength metrics (like a Wilks score, or Dots ), and visualizes Squat,  bench press and Deadlift progression over time
+<br>
+this web app helps the powerlifters grow 
+>>>>>>> c5a7e82c592cd5f7f982bf48aa4e9061b09f7fa6
