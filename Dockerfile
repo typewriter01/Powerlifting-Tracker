@@ -15,4 +15,4 @@ COPY --from=build /app/frontend ./frontend
 COPY --from=build /app/data ./data
 
 EXPOSE 8080
-CMD ['./powerlifting_app"]
+CMD ["./powerlifting_app"]
