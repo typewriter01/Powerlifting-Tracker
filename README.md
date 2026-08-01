@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Powerlifting Tracker
+#STRENGTHUP ----- Powerlifting Tracker
 
 A lightweight C++ web application for powerlifters to track nutrition, log squat/bench/deadlift sessions, calculate relative strength scores, and visualize progress over time.
 
